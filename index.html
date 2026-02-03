@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ศิลปวัฒนธรรมล้านนา - หน้าแรก" />
+    <title>ศิลปวัฒนธรรมล้านนา</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      function toggleNav(){document.querySelector('.nav-list').classList.toggle('show')}
+      document.addEventListener('click', e => { if(e.target.matches('.nav-list a')) document.querySelector('.nav-list').classList.remove('show') })
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="brand">
+          <h1 class="site-title">ศิลปวัฒนธรรมล้านนา</h1>
+        </div>
+        <button class="nav-toggle" aria-label="เปิดเมนู" onclick="toggleNav()">เมนู ☰</button>
+        <nav class="nav-list" aria-label="เมนูหลัก">
+          <a href="index.html">หน้าแรก</a>
+          <a href="history.html">ประวัติ</a>
+          <a href="festivals.html">เทศกาล</a>
+          <a href="arts.html">ศิลปะ</a>
+          <a href="crafts.html">หัตถกรรม</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h2>ยินดีต้อนรับสู่ศิลปวัฒนธรรมล้านนา</h2>
+          <p>เว็บไซต์นี้นำเสนอประวัติ ประเพณี ศิลปกรรม และหัตถกรรมของล้านนา พร้อมแหล่งข้อมูลอ่านต่อ</p>
+        </div>
+      </section>
+
+      <section class="content-section container">
+        <h3>Highlights</h3>
+        <ul>
+          <li><strong>วัดและสถาปัตยกรรม:</strong> เยี่ยมชมวัดสำคัญที่แสดงศิลปะล้านนา เช่น วัดพระสิงห์ และวัดเจดีย์หลวง</li>
+          <li><strong>เทศกาล:</strong> ปี๋ใหม่เมือง (สงกรานต์เหนือ) เป็นช่วงที่ชุมชนมีพิธีกรรมและการละเล่นพื้นบ้าน</li>
+          <li><strong>หัตถกรรม:</strong> ผ้าทอมือและเครื่องเงินเป็นงานฝีมือที่มีเทคนิคเฉพาะถิ่นและเรื่องราวทางวัฒนธรรม</li>
+        </ul>
+      </section>
+
+      <section class="content-section container">
+        <h3>สำรวจ</h3>
+        <div class="grid">
+          <article class="card">
+            <h4>ประวัติ</h4>
+            <p>ล้านนามีรากฐานจากอาณาจักรโบราณ เช่น อาณาจักรหริภุญชัย และมีการแลกเปลี่ยนวัฒนธรรมกับเพื่อนบ้าน ตั้งแต่ศิลปะ เครื่องแต่งกาย ไปจนถึงการปกครองท้องถิ่น</p>
+            <p><a href="history.html">อ่านต่อ</a></p>
+          </article>
+
+          <article class="card">
+            <h4>เทศกาล</h4>
+            <p>เทศกาลสำคัญเช่น ปี๋ใหม่เมือง (สงกรานต์เหนือ) ที่เน้นพิธีรดน้ำดำหัวและทำบุญ อีกทั้งมีประเพณีลอยกระทงสายและงานประจำปีของแต่ละชุมชน</p>
+            <p><a href="festivals.html">อ่านต่อ</a></p>
+          </article>
+
+          <article class="card">
+            <h4>ศิลปะ</h4>
+            <p>ศิลปะล้านนาครอบคลุมจิตรกรรมฝาผนัง งานแกะสลักไม้ เครื่องดนตรีพื้นเมือง และการแสดงที่สะท้อนวิถีชีวิตและศรัทธา</p>
+            <p><a href="arts.html">อ่านต่อ</a></p>
+          </article>
+
+          <article class="card">
+            <h4>หัตถกรรม</h4>
+            <p>ผ้าโบราณเช่นผ้าเชียงใหม่ ลวดลายตีนจก การทอมือ และงานเงิน-เครื่องไม้ที่สืบทอดจากช่างฝีมือตระกูลต่างๆ</p>
+            <p><a href="crafts.html">อ่านต่อ</a></p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© 2026 ศิลปวัฒนธรรมล้านนา</div>
+    </footer>
+  </body>
+</html>
